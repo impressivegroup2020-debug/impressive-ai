@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: impressive-ai
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    headers:
+      - path: /data.json
+        name: Cache-Control
+        value: no-cache

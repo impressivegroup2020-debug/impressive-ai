@@ -1,0 +1,189 @@
+{
+ "updated": "2026-11-28",
+ "news": [
+  {
+   "audience": "Families upgrading to villas; HNI investors",
+   "category": "Ready properties",
+   "factType": "confirmed",
+   "format": "Area spotlight poster or carousel",
+   "headline": "Ready villa sales jump 34.1% in October as buyers shift to completed homes",
+   "opportunity": "Villa community spotlight (e.g. Dubai Hills, Palm Jumeirah) framed around ready-villa demand.",
+   "published": "2026-11-19",
+   "sections": [
+    "trends",
+    "investment"
+   ],
+   "source": "Khaleej Times (Engel & Völkers data)",
+   "summary": "Ready villa transactions rose from 211 in September to 283 in October 2026 (+34.1%). Secondary residential sales rose 19.8% to 3,861 deals worth Dh11.8bn, and secondary homes were 37.9% of all residential deals, the highest share since June 2025.",
+   "url": "https://www.khaleejtimes.com/property/dubai-ready-villa-sales-jump-october",
+   "why": "Villa demand in the secondary market is picking up. The report notes this reflects more activity and sales value, not necessarily higher individual prices.",
+   "id": "2026-11-19-ready-villas-34pct"
+  },
+  {
+   "audience": "First-time Indian buyers",
+   "category": "Competitor format",
+   "factType": "observed",
+   "format": "POV Reel",
+   "headline": "\"I have ₹45 lakh – what can I get in Dubai?\" budget-question Reel hits 274K views",
+   "opportunity": "\"What a budget buys\" education piece using price-per-sq-ft data rather than a specific listing (no listing ads until the RERA number is on file).",
+   "published": "2026-11-13",
+   "sections": [
+    "competitors"
+   ],
+   "source": "Instagram @qadi.dxb (via vidIQ outlier search)",
+   "summary": "A POV Reel where a buyer asks an agent what a set rupee budget buys in Dubai reached about 274.6K views, over 600 times the account's median.",
+   "url": "https://www.instagram.com/reel/DfqxOyftY5r",
+   "why": "Budget-led hooks in rupees grab Indian buyers in the first 3 seconds.",
+   "id": "2026-11-13-competitor-budget-question"
+  },
+  {
+   "audience": "NRI and Indian investors wanting rental income now; end-users relocating to Dubai",
+   "category": "Ready properties",
+   "factType": "confirmed",
+   "format": "Data poster + 30-second Reel",
+   "headline": "Dubai ready-home sales hit Dh10.1bn in October, highest since March",
+   "opportunity": "\"Ready vs off-plan: which fits your goal?\" explainer with the October numbers.",
+   "published": "2026-11-12",
+   "sections": [
+    "top",
+    "trends",
+    "opportunities"
+   ],
+   "source": "Khaleej Times (Cavendish Maxwell data)",
+   "summary": "Ready residential sales passed Dh10.1bn across 3,702 transactions in October 2026, up more than 20% on September and 36% of all residential sales. Total residential sales were about Dh25.35bn across 10,252 deals; transactions were down nearly 44% on October 2025.",
+   "url": "https://www.khaleejtimes.com/business/dubai-ready-property-sales-hit-highest-level-at-dh101-billion",
+   "usedOn": "2026-11-28",
+   "why": "Buyers are shifting toward completed homes they can live in or rent out straight away, while overall volumes are below last year's record pace.",
+   "id": "2026-11-12-ready-sales-10bn"
+  },
+  {
+   "audience": "Kannadiga and Indian investors",
+   "category": "Competitor format",
+   "factType": "observed",
+   "format": "Reel (two presenters or split screen) + Creative 3D poster",
+   "headline": "\"India vs Dubai\" side-by-side comparison Reel reaches 8.5M views",
+   "opportunity": "Our own \"Bengaluru vs Dubai\" comparison for Kannadiga investors. Every India and Dubai figure must come from a cited source.",
+   "published": "2026-11-05",
+   "sections": [
+    "competitors",
+    "opportunities"
+   ],
+   "source": "Instagram @shujait.realtor.dubai (via vidIQ outlier search)",
+   "summary": "A two-presenter split-screen Reel comparing what the same budget buys in India vs Dubai reached about 8.5M views, roughly 27 times the creator's usual reach.",
+   "url": "https://www.instagram.com/reel/DfXu6TzBRs9",
+   "why": "Comparison formats aimed at Indian buyers are breaking out right now; the audience matches ours closely.",
+   "id": "2026-11-05-competitor-india-vs-dubai"
+  },
+  {
+   "audience": "Tenants, end-users, investors",
+   "category": "Supply",
+   "factType": "confirmed",
+   "format": "Ultra Luxury lifestyle poster",
+   "headline": "About 38,000 homes handed over Jan–Sep 2026, up 41.4%",
+   "opportunity": "Keys-handover / new-community lifestyle content (no specific listings until RERA number is on file).",
+   "published": "2026-11-02",
+   "sections": [
+    "trends",
+    "rentals"
+   ],
+   "source": "Khaleej Times (Cavendish Maxwell data)",
+   "summary": "Dubai delivered about 38,000 residential units between January and September 2026, up 41.4% year on year, including about 12,400 in Q3. Q3 residential sales were Dh72.6bn across 33,900 deals, the lowest quarterly count since Q1 2024.",
+   "url": "https://www.khaleejtimes.com/business/dubai-rents-1-in-5-tenants-now-pays-less-than-before-as-rentals-ease-on-new-supply",
+   "why": "New supply explains why rents are easing and why ready-home choice is wider.",
+   "id": "2026-11-02-deliveries-38k"
+  },
+  {
+   "audience": "Yield-focused NRI and international investors",
+   "category": "Investment / ROI",
+   "factType": "confirmed",
+   "format": "Investor poster (Bold Investment style) + Reel",
+   "headline": "Gross rental yields averaged 6.6% for apartments and 4.9% for villas in Q3",
+   "opportunity": "\"Apartment or villa: which earns more?\" investor explainer. Must say gross, before costs.",
+   "published": "2026-11-02",
+   "sections": [
+    "investment",
+    "opportunities"
+   ],
+   "source": "Khaleej Times (Cavendish Maxwell data)",
+   "summary": "Average gross rental yields in Q3 2026 were 6.6% for apartments and 4.9% for villas and townhouses. These are market averages before service charges and other costs.",
+   "url": "https://www.khaleejtimes.com/business/dubai-rents-1-in-5-tenants-now-pays-less-than-before-as-rentals-ease-on-new-supply",
+   "why": "Yield is the number investors compare across cities; apartments currently out-yield villas by a clear margin.",
+   "id": "2026-11-02-gross-yields-q3"
+  },
+  {
+   "audience": "Off-plan investors, first-time Dubai buyers",
+   "category": "Off-plan launches",
+   "factType": "confirmed",
+   "format": "Modern Editorial poster",
+   "headline": "Developers launched 48 projects in Q3, down 72.7% year on year",
+   "opportunity": "\"What the launch slowdown means for off-plan buyers\" myth-busting post.",
+   "published": "2026-11-02",
+   "sections": [
+    "launches",
+    "trends"
+   ],
+   "source": "Khaleej Times (Cavendish Maxwell data)",
+   "summary": "48 projects with 15,300 units were launched in Q3 2026, down 72.7% and 62.9% year on year. Cavendish Maxwell's Ronan Arthur called it \"a significant scaling back of development\" (opinion).",
+   "url": "https://www.khaleejtimes.com/business/dubai-rents-1-in-5-tenants-now-pays-less-than-before-as-rentals-ease-on-new-supply",
+   "why": "Fewer new off-plan launches means less future supply; buyers have fewer fresh options while existing projects complete.",
+   "id": "2026-11-02-launches-down"
+  },
+  {
+   "audience": "Sellers, buyers waiting on the sidelines",
+   "category": "Prices",
+   "factType": "confirmed",
+   "format": "Minimal Premium poster with one number",
+   "headline": "Average sale price Dh1,644 per sq ft in September, down 2.2% year on year",
+   "opportunity": "\"Mistakes sellers make in a cooling market\" or \"Is now a buyer's window?\" (state facts, no predictions).",
+   "published": "2026-11-02",
+   "sections": [
+    "prices",
+    "trends"
+   ],
+   "source": "Khaleej Times (Cavendish Maxwell data)",
+   "summary": "Average residential sale prices were Dh1,644 per sq ft in September 2026, down 2.2% year on year, the first annual decline since the post-pandemic recovery began.",
+   "url": "https://www.khaleejtimes.com/business/dubai-rents-1-in-5-tenants-now-pays-less-than-before-as-rentals-ease-on-new-supply",
+   "why": "Buyers may have more room to negotiate; sellers need sharper pricing advice.",
+   "id": "2026-11-02-price-per-sqft"
+  },
+  {
+   "audience": "Tenants in Dubai, landlords and investors with let units",
+   "category": "Rentals",
+   "factType": "confirmed",
+   "format": "Carousel (3–4 slides) + Reel",
+   "headline": "1 in 5 Dubai tenants now pays less as rents ease on new supply",
+   "opportunity": "\"Renewing your lease? What to ask for\" for tenants, plus a landlord version on pricing to keep tenants.",
+   "published": "2026-11-02",
+   "sections": [
+    "top",
+    "rentals",
+    "opportunities"
+   ],
+   "source": "Khaleej Times (Cavendish Maxwell data)",
+   "summary": "21.4% of Q3 2026 rental transactions recorded a lower rent than the previous contract (up from 4.8% in Q1); 38.7% renewed at the same rent and 40% saw an increase (down from 59.4%). Average rent was Dh77.3 per sq ft in September, up 5.5% year on year.",
+   "url": "https://www.khaleejtimes.com/business/dubai-rents-1-in-5-tenants-now-pays-less-than-before-as-rentals-ease-on-new-supply",
+   "why": "Tenants have more negotiating power for the first time in years; landlords need realistic pricing to keep units let.",
+   "id": "2026-11-02-tenants-pay-less"
+  }
+ ],
+ "library": [
+  {
+   "caption": "Dubai buyers are choosing keys over promises. 🔑\n\nIn October 2026, ready-home sales in Dubai crossed AED 10.1 billion. That's the highest monthly level since March 2026. Ready homes made up 36% of all residential sales, and ready villa sales jumped 34.1% vs September.\n\nWhy it matters for investors: a ready home can start earning rent from day one. Apartment gross rental yields averaged 6.6% in Q3 2026.\n\nOverall sales are still below last year's record pace and new launches have slowed. That makes choosing the right building and community more important than ever.\n\nReady or off-plan: which fits your goal? WhatsApp us for a free consultation.\n📲 +971 50 354 1953 / +971 50 746 5012\nImpressive Real Estate LLC · We Admire You",
+   "date": "2026-11-28",
+   "driveUrl": "https://drive.google.com/drive/folders/1cJSlVnaWL5_-y1FwZZ9lofMPxbTWFycB",
+   "format": "Single poster + Reel script",
+   "hashtags": "#DubaiRealEstate #DubaiProperty #ReadyProperty #DubaiInvestment #RentalYield #NRIInvestment #KannadigaInDubai #DubaiMarketUpdate #PropertyInvestment #ImpressiveRealEstate",
+   "reel": "0–3s  Burj Khalifa push-in, cut to a hand turning a key. VO: \"Dubai buyers just did something they haven't done since March.\"\n3–8s  Chethan on camera. VO: \"In October, ready-home sales crossed 10.1 billion dirhams.\"\n8–13s  Palm Jumeirah villas aerial, then Dubai Hills. VO: \"Ready homes were 36% of all sales, and ready villa sales jumped 34% in a month.\"\n13–19s  Marina-view interior. VO: \"A ready home can earn rent from day one. Apartments averaged 6.6% gross yield last quarter.\"\n19–25s  Sheikh Zayed Road night timelapse, client handshake. VO: \"The market is more selective now, so the right building matters more than ever.\"\n25–30s  Chethan to camera, end card. VO: \"Ready or off-plan? WhatsApp me. I'll tell you honestly which fits your goal.\"",
+   "sources": "Khaleej Times 12 Nov 2026 (Cavendish Maxwell); Khaleej Times 19 Nov 2026 (Engel & Völkers); Khaleej Times 2 Nov 2026 (Cavendish Maxwell)",
+   "status": "Approved – owner to post",
+   "style": "Original template (v2)",
+   "topic": "Ready Homes Are Back (market update)",
+   "id": "2026-11-28"
+  }
+ ],
+ "briefing": {
+  "date": "2026-11-28",
+  "message": "The big story is the shift to ready homes: October ready sales were the highest since March, while rents are easing as new supply arrives.",
+  "id": "2026-11-28"
+ }
+}
